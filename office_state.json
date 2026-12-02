@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T08:00+08:00",
+ "updated": "Wed 2026-12-02 9:10 AM CST (UTC+08:00)",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "12h 回報：回補接力中(broker 剩898天)；12/02 補跑 daily 因 MOPS SSL 失敗"
+   "task": "巡查完：待Roy清Varnish、貼SSH公鑰；台股12/01更新失敗；5專案停滯"
   },
   "marketing": {
    "name": "行銷專員",
