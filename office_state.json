@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-27T20:10:00+08:00",
+ "updated": "2026-12-02T08:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "idle",
-   "task": "20:00 進度回報"
+   "status": "working",
+   "task": "12h 回報：回補接力中(broker 剩898天)；12/02 補跑 daily 因 MOPS SSL 失敗"
   },
   "marketing": {
    "name": "行銷專員",
@@ -39,7 +39,7 @@
   "trader": {
    "name": "程式交易專員",
    "status": "working",
-   "task": "FinMind 分點回補 接力中，最舊 2025-08-20"
+   "task": "FinMind 回補 run 46757669105 進行中"
   },
   "designer": {
    "name": "美編專員",
@@ -68,12 +68,6 @@
   }
  },
  "events": [
-  {
-   "time": "Sun 2026-11-08 12:25 PM CST (UTC+08:00)",
-   "from": "trader",
-   "to": "gm",
-   "say": "階段1說明與30項對照完成（Codex已核對），待Roy確認定義與分點資料來源"
-  },
   {
    "time": "Sun 2026-11-08 5:53 PM CST (UTC+08:00)",
    "from": "trader",
@@ -159,6 +153,10 @@
   {
    "time": "2026-11-27T20:10:00+08:00",
    "text": "GM 回報：回補最舊 2025-08-20，磁碟剩 54G"
+  },
+  {
+   "t": "2026-12-02T08:00+08:00",
+   "text": "GM回報：daily 補跑失敗(MOPS SSL)，回補續跑"
   }
  ]
 }
