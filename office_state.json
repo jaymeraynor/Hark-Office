@@ -1,5 +1,5 @@
 {
- "updated": "Wed 2026-12-02 9:10 AM CST (UTC+08:00)",
+ "updated": "Wed 2026-12-02 10:05 AM CST (UTC+08:00)",
  "roles": {
   "gm": {
    "name": "總經理",
@@ -63,8 +63,8 @@
   },
   "tender": {
    "name": "標案小幫手",
-   "status": "idle",
-   "task": "11/27 今天找到 15 件照明相關標案"
+   "status": "done",
+   "task": "12/02 找到 26 件新照明相關標案（多為路燈維護）"
   }
  },
  "events": [
