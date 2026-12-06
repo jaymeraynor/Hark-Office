@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05 20:05 CST",
+ "updated": "2026-12-06T08:10:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "20:00 回報"
+   "task": "12/6 08:00 進度回報"
   },
   "marketing": {
    "name": "行銷專員",
@@ -39,7 +39,7 @@
   "trader": {
    "name": "程式交易專員",
    "status": "working",
-   "task": "FinMind 分點回補進行中（已 514 日，最舊 2024-05-16）"
+   "task": "FinMind 分點回補 547/1238 日（最舊 2024-03-27）"
   },
   "designer": {
    "name": "美編專員",
@@ -68,12 +68,6 @@
   }
  },
  "events": [
-  {
-   "time": "Thu 2026-11-19 20:44 CST (UTC+08:00)",
-   "from": "trader",
-   "to": "gm",
-   "say": "Draft PR #15 finmind-backfill (Codex r7 P0=0 P1=1 已知風險) + #16 finmind-hotcold (Codex r3 P0 已修/P1=1 已知風險)；需 Roy 決定合併 #15 才能 workflow_dispatch 開跑（Sponsor 12/19 到期，約 18 天）"
-  },
   {
    "time": "Fri 2026-11-20 19:10 CST (UTC+08:00)",
    "from": "gm",
@@ -150,6 +144,10 @@
   {
    "t": "2026-12-05 20:05",
    "text": "GM 回報：回補 514 日，最舊 2024-05-16"
+  },
+  {
+   "t": "2026-12-06T08:10:00+08:00",
+   "text": "GM 回報：回補 547/約1238 日，磁碟剩 51G，daily 正常"
   }
  ]
 }
