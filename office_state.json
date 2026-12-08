@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08 08:10",
+ "updated": "2026-12-08 09:10",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "working",
-   "task": "12h 進度回報：FinMind 回補持續（約 636 日已落地，最舊 2023-10-12）"
+   "status": "idle",
+   "task": "09:00 巡查：妖怪溫泉v1.0.64、粉專第五篇已發；其餘待Roy事項無變"
   },
   "marketing": {
    "name": "行銷專員",
