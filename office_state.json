@@ -1,75 +1,100 @@
 {
- "updated": "2026-12-12T20:10:00+08:00",
+ "updated": "2026-12-12T21:09:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "20:00 回報：FinMind 回補至 2023-01-09，剩約370日"
-  },
-  "marketing": {
-   "name": "行銷專員",
-   "status": "waiting",
-   "task": "12/03 粉專短文「LED 燈具保養」草稿待 Roy 同意發布"
-  },
-  "keyword": {
-   "name": "關鍵字研究專員",
-   "status": "idle",
-   "task": "待命"
-  },
-  "programmer": {
-   "name": "程式專員",
-   "status": "waiting",
-   "task": "3D 倉儲 MVP v0.1 完成（Codex 審 1 輪已修），待 Roy 試用"
-  },
-  "security": {
-   "name": "資訊安全專員",
-   "status": "idle",
-   "task": "待命"
+   "task": "分派工作"
   },
   "ops": {
    "name": "專業經理人",
    "status": "idle",
-   "task": "3D 倉儲規格 v0.1 已交"
+   "task": ""
   },
   "analyst": {
    "name": "資料分析專員",
    "status": "idle",
-   "task": "待命"
+   "task": ""
+  },
+  "warehouse": {
+   "name": "倉管專員",
+   "status": "waiting",
+   "task": "庫存整理待Roy提供資料"
+  },
+  "erp": {
+   "name": "ERP導入專員",
+   "status": "waiting",
+   "task": "Odoo料號待資料"
+  },
+  "marketing": {
+   "name": "行銷專員",
+   "status": "waiting",
+   "task": "Winstar 12/10貼文已發，待下一篇"
+  },
+  "designer": {
+   "name": "美編專員",
+   "status": "working",
+   "task": "繪製財神辦公室人物"
+  },
+  "webdirector": {
+   "name": "網站總監",
+   "status": "waiting",
+   "task": "官網維護待Roy決定"
+  },
+  "keyword": {
+   "name": "關鍵字研究專員",
+   "status": "idle",
+   "task": ""
+  },
+  "webmaint": {
+   "name": "網頁維護專員",
+   "status": "working",
+   "task": "更新財神辦公室頁面"
+  },
+  "programmer": {
+   "name": "程式專員",
+   "status": "waiting",
+   "task": "妖怪溫泉瀑布問題待查"
   },
   "trader": {
    "name": "程式交易專員",
    "status": "working",
-   "task": "FinMind 分點回補接力中"
+   "task": "台股資料回補（約12/18完成）"
   },
-  "designer": {
-   "name": "美編專員",
+  "security": {
+   "name": "資訊安全專員",
    "status": "idle",
-   "task": "待命"
+   "task": ""
   },
-  "erp": {
-   "name": "ERP導入專員",
-   "status": "working",
-   "task": "Odoo 19 導入：查證版本差異、擬導入計畫"
-  },
-  "webmaint": {
-   "name": "網頁維護專員",
-   "status": "idle",
-   "task": "待命：等待網站更新需求"
-  },
-  "warehouse": {
-   "name": "倉管專員",
-   "status": "working",
-   "task": "規劃貨架儲位：平板燈、燈管、工事燈、空台"
-  },
-  "tender": {
-   "name": "標案小幫手",
-   "status": "done",
-   "task": "12/12 今日無新標案"
+  "energy": {
+   "name": "能源政策專員",
+   "status": "waiting",
+   "task": "能源平台與補助待Roy資料"
   },
   "sourcing": {
    "name": "選品進口專員",
-   "status": "working",
-   "task": "找競爭低、毛利≥60%的進口商品（研究中）"
+   "status": "waiting",
+   "task": "等Roy選品資料"
+  },
+  "tender": {
+   "name": "標案小幫手",
+   "status": "waiting",
+   "task": "11件政府標案待Roy決定"
+  },
+  "nora": {
+   "name": "Nora",
+   "status": "idle",
+   "task": ""
+  },
+  "irene": {
+   "name": "Irene",
+   "status": "idle",
+   "task": ""
+  },
+  "tomi": {
+   "name": "Tomi",
+   "status": "idle",
+   "task": ""
   }
  },
  "events": [
