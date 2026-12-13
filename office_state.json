@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T08:05+08:00",
+ "updated": "Sun 2026-12-13 9:05 AM CST (UTC+08:00)",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "working",
-   "task": "08:00 進度回報：FinMind 回補接力中"
+   "status": "idle",
+   "task": "12/13 巡查：料號整理v0.5、型錄/官網進行中"
   },
   "ops": {
    "name": "專業經理人",
