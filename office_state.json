@@ -1,10 +1,10 @@
 {
- "updated": "Sun 2026-12-13 9:05 AM CST (UTC+08:00)",
+ "updated": "2026-12-13T20:10:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "idle",
-   "task": "12/13 巡查：料號整理v0.5、型錄/官網進行中"
+   "status": "working",
+   "task": "台股進度回報"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,12 +59,12 @@
   "trader": {
    "name": "程式交易專員",
    "status": "working",
-   "task": "FinMind 分點回補 run 49025564158 進行中，約 2022-11 回補中"
+   "task": "FinMind 分點回補（最舊 2022-09-30）"
   },
   "security": {
    "name": "資訊安全專員",
    "status": "idle",
-   "task": "待命"
+   "task": ""
   },
   "energy": {
    "name": "能源政策專員",
