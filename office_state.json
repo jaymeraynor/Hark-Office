@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14 20:10",
+ "updated": "2026-12-15T08:10:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "台股20:00回報：FinMind回補進行中"
+   "task": "12h 進度回報：FinMind 回補至 2022-05-19，剩約 220 交易日"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,7 +59,7 @@
   "trader": {
    "name": "程式交易專員",
    "status": "working",
-   "task": "FinMind分點回補至2022-06-28，剩約245交易日"
+   "task": "FinMind 分點回補（資料日 2022-05-19 起往前）"
   },
   "security": {
    "name": "資訊安全專員",
