@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T08:10:00+08:00",
+ "updated": "Tue 2026-12-15 9:12 AM CST (UTC+08:00)",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "working",
-   "task": "12h 進度回報：FinMind 回補至 2022-05-19，剩約 220 交易日"
+   "status": "idle",
+   "task": "巡查完成：19專案無新卡點，新增日月光改機專案"
   },
   "ops": {
    "name": "專業經理人",
