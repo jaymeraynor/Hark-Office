@@ -1,10 +1,10 @@
 {
- "updated": "Sat 2026-12-19 9:10 AM CST (UTC+08:00)",
+ "updated": "2026-12-19T20:10:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "12/19 巡查：台股 PR#27/#23 已合併、#16 待決；料號整理5題待Roy答"
+   "task": "20:00 台股進度回報"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,7 +59,7 @@
   "trader": {
    "name": "程式交易專員",
    "status": "idle",
-   "task": "等 Roy 決定是否停看門狗 backfill cron"
+   "task": "回補完成；Roy 直接與 Astra 對話，Hark 追蹤"
   },
   "security": {
    "name": "資訊安全專員",
