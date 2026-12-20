@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T20:10:00+08:00",
+ "updated": "2026-12-20 08:05",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "20:00 台股進度回報"
+   "task": "台股 12 小時進度回報"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,12 +59,12 @@
   "trader": {
    "name": "程式交易專員",
    "status": "idle",
-   "task": "回補完成；Roy 直接與 Astra 對話，Hark 追蹤"
+   "task": "回補完成；Astra 由 Roy 直接對話"
   },
   "security": {
    "name": "資訊安全專員",
    "status": "idle",
-   "task": "待命"
+   "task": "無待審項目"
   },
   "energy": {
    "name": "能源政策專員",
