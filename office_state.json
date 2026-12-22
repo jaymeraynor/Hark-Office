@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T08:10:00+08:00",
+ "updated": "Tue 2026-12-22 9:12 AM CST (UTC+08:00)",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "working",
-   "task": "台股 12 小時進度回報"
+   "status": "idle",
+   "task": "12/22 巡查完成：4 件待 Roy 決定"
   },
   "ops": {
    "name": "專業經理人",
