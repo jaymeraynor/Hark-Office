@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T08:10:00+08:00",
+ "updated": "Sat 2026-12-26 9:12 AM CST (UTC+08:00)",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "working",
-   "task": "08:00 進度回報：磁碟9.5G、每日更新成功、tw_web正常"
+   "status": "idle",
+   "task": "09:00 巡查：官網sitemap修好、照度文已發；標案12/28-29待Roy決定"
   },
   "ops": {
    "name": "專業經理人",
