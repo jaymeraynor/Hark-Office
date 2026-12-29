@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T20:15+08:00",
+ "updated": "2026-12-29T08:10:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "20:00 進度回報"
+   "task": "08:00 進度回報：VM 磁碟28G、每日更新成功"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,12 +59,12 @@
   "trader": {
    "name": "程式交易專員",
    "status": "idle",
-   "task": "T04 PR #28 待 Codex 驗收"
+   "task": "等 Roy 決定 T04 PR#28"
   },
   "security": {
    "name": "資訊安全專員",
    "status": "idle",
-   "task": "磁碟28G、每日更新成功"
+   "task": "待命"
   },
   "energy": {
    "name": "能源政策專員",
