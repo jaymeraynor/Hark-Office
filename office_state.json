@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T20:10:00+08:00",
+ "updated": "2026-12-30 08:05",
  "roles": {
   "gm": {
    "name": "總經理",
-   "status": "idle",
-   "task": "20:00 進度回報"
+   "status": "working",
+   "task": "台股 12h 回報：資料更新正常"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,12 +59,12 @@
   "trader": {
    "name": "程式交易專員",
    "status": "idle",
-   "task": "等 Roy 裁定四方會議分歧"
+   "task": "待 Roy 裁定飆股指標分歧"
   },
   "security": {
    "name": "資訊安全專員",
    "status": "idle",
-   "task": "磁碟28G、tw_web 正常"
+   "task": "無待審"
   },
   "energy": {
    "name": "能源政策專員",
