@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02 09:10",
+ "updated": "2027-01-02T20:05:00+08:00",
  "roles": {
   "gm": {
    "name": "總經理",
    "status": "working",
-   "task": "09:10 巡查：33專案，SeoKit/官網sitemap/控制系統有進展"
+   "task": "20:00 進度回報"
   },
   "ops": {
    "name": "專業經理人",
@@ -59,12 +59,12 @@
   "trader": {
    "name": "程式交易專員",
    "status": "idle",
-   "task": "等 Roy 決定 daily2027／PR #28"
+   "task": "待 Roy 決定"
   },
   "security": {
    "name": "資訊安全專員",
    "status": "idle",
-   "task": "R2 寫入維持暫停"
+   "task": "待命"
   },
   "energy": {
    "name": "能源政策專員",
